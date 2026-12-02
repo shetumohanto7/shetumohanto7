@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://deepg.dev"><img alt="Website: deepg.dev" src="https://img.shields.io/badge/Web-deepg.dev-1a6b5a?style=flat-square&amp;labelColor=33524a"></a>
   <a href="https://linkedin.com/in/shetumohanto"><img alt="LinkedIn: shetumohanto" src="https://img.shields.io/badge/LinkedIn-shetumohanto-1a6b5a?style=flat-square&amp;labelColor=33524a&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNzVoNHYxMUgzem02LjUgMGgzLjh2MS42aC4wNWMuNTMtMSAxLjgzLTIuMDUgMy43Ny0yLjA1IDQuMDMgMCA0Ljc4IDIuNjUgNC43OCA2LjF2NS4zNWgtNHYtNC43NWMwLTEuMTMtLjAyLTIuNi0xLjU4LTIuNi0xLjU5IDAtMS44MyAxLjI0LTEuODMgMi41MnY0LjgzaC00eiIvPjwvc3ZnPg%3D%3D"></a>
-  <a href="https://scholar.google.com/citations?user=yZyv_BgAAAAJ&amp;hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-publications-1a6b5a?style=flat-square&amp;labelColor=33524a&amp;logo=googlescholar&amp;logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=yZyv_BgAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-publications-1a6b5a?style=flat-square&amp;labelColor=33524a&amp;logo=googlescholar&amp;logoColor=white"></a>
   <a href="https://openreview.net/forum?id=fF6n8gDCZH"><img alt="ICLR 2026 paper" src="https://img.shields.io/badge/ICLR%202026-FlowNIB-1a6b5a?style=flat-square&amp;labelColor=33524a"></a>
 </p>
 
